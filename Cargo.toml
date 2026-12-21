@@ -1,0 +1,24 @@
+[package]
+name = "kart"
+version = "0.0.1"
+edition = "2021"
+authors = ["kmvdata"]
+description = "A collection of reusable egui components."
+license-file = "LICENSE"
+repository = "https://github.com/kmvdata/kart"
+readme = "README.md"
+keywords = ["gui", "egui", "components"]
+categories = ["gui"]
+
+[dependencies]
+egui = "0.38"
+
+# eframe 仅被 example 使用，放到 dev-dependencies 以消除
+# `cargo publish` 预检时的 unused dependency 警告。
+[dev-dependencies]
+eframe = "0.38"
+
+# 示例程序放在 src/examples 下，用 `cargo run --example hello_kart` 打开窗口。
+[[example]]
+name = "hello_kart"
+path = "src/examples/hello_kart/main.rs"

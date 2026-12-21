@@ -1,0 +1,17 @@
+# Rust / Cargo 构建产物（中间文件）
+/target
+**/*.rs.bk
+Cargo.lock.bak
+
+# 备份文件（编辑器生成的 *~ 临时文件）
+*~
+
+# 操作系统 / 编辑器目录
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# 环境变量
+.env
